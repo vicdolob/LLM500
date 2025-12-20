@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дабрабыт - ИТ-архитектура банка</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Боковое меню -->
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>Дабрабыт ИТ-архитектура</h3>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#" data-page="home" class="active">Главная</a></li>
+                <li><a href="#" data-page="level1">1. Front Office</a></li>
+                <li><a href="#" data-page="level2">2. Middle Office</a></li>
+                <li><a href="#" data-page="level3">3. Back Office</a></li>
+                <li><a href="#" data-page="level4">4. Data Layer</a></li>
+                <li><a href="#" data-page="level5">5. Infrastructure</a></li>
+                <li><a href="#" data-page="emerging">Инновационные технологии</a></li>
+                <li><a href="#" data-page="auxiliary">Вспомогательные сервисы</a></li>
+                <li><a href="#" data-page="architecture">Архитектура</a></li>
+            </ul>
+        </nav>
+
+        <!-- Основной контент -->
+        <main id="content" class="content">
+            <div id="page-home" class="page active">
+                <header>
+                    <h1>Информационные системы банка Дабрабыт</h1>
+                    <div class="theme-toggle">
+                        <button id="darkModeToggle">🌙</button>
+                    </div>
+                </header>
+                
+                <section class="intro">
+                    <p>Добро пожаловать в интерактивный конспект по ИТ-архитектуре банка Дабрабыт. Это веб-приложение содержит подробное описание всех информационных систем банка, разложенных по архитектурным уровням.</p>
+                    
+                    <div class="architecture-overview">
+                        <h2>Архитектурные уровни:</h2>
+                        <ul>
+                            <li><strong>1. Front Office (PRESENTATION LAYER)</strong> - клиентские каналы взаимодействия</li>
+                            <li><strong>2. Middle Office (MIDDLEWARE LAYER)</strong> - безопасность, риски, интеграция</li>
+                            <li><strong>3. Back Office (BACKEND LAYER)</strong> - ядро банковских операций</li>
+                            <li><strong>4. Data Layer</strong> - хранение данных</li>
+                            <li><strong>5. Infrastructure Layer</strong> - инфраструктурные компоненты</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="navigation-hint">
+                        <p>Для навигации используйте меню слева. Каждый раздел содержит подробную информацию о системах этого уровня.</p>
+                    </div>
+                </section>
+            </div>
+            
+            <!-- Страницы для каждого уровня будут добавлены динамически -->
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
